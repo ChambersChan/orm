@@ -92,7 +92,7 @@
     "@repo/test-utils": "workspace:8.0.0-rc.28",
     "@repo/tsconfig": "workspace:8.0.0-rc.28",
     "@repo/tsdown": "workspace:8.0.0-rc.28",
-    "@types/lodash": "4.17.27",
+    "@types/lodash": "4.17.28",
     "@types/pg": "catalog:",
     "cli-journeys": "workspace:8.0.0-rc.28",
     "commander": "^15.0.0",
